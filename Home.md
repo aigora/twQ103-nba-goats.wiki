@@ -38,3 +38,34 @@ Ahora adjuntamos las imágenes de como se desarrollaría el programa identicamen
 ![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%201%20Equipos%20Este.png?raw=true)
 ![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%201%20Jugadores%20x%20equipo%20Este.png?raw=true)
 https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%201%20Estadisticas%20Este.png?raw=true
+
+
+MENÚ OPCIÓN 2:
+Si se elige la opción 2. Esta parte sirve para que el usuario sea capaz de crear los playoffs que el crea que pueda ocurrir, decidiendo el campeón de cada conferencia de la NBA de una forma muy realista, ya que los emparejamientos son como ocurren en la realidad, enfrentando el primero de la conferencia contra el octavo, el segundo contra el séptimo, etc. Primero te sale el menú de qué conferencia quieres hacer el dibujo de los playoffs de la NBA, puedes escoger entre en el Este y el Oeste como sale en la imagen.
+
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%202%20Menu%20(2).png?raw=true)
+
+MENU OESTE:
+Si escoges el Oeste se te muestran los 15 equipos de dicha conferencia, para que así el usuario no tenga problemas al escoger los equipos que se han clasificado. El programa te va pidiendo los 8 clasificados para los playoffs.
+
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%202%20-%203%20-%201%20(2).png?raw=true)
+
+Luego, cuando ya has escogido los 8 equipos, te muestran los emparejamientos dependiendo del orden de la clasificación que el usuario ha escrito anteriormente. Se escogen los vencedores, que van pasando de ronda hasta que solo queda tu campeón.
+
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%202%20-%203%20-%202%20(2).png?raw=true)
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%202%20-%203%20-%203%20(2).png?raw=true)
+
+MENU ESTE:
+Al escoger el Este, pasa exactamente lo mismo, primero muestra los 15 equipos de la conferencia para que el usuario lo tenga más fácil y no se le olvide ningún equipo y elija los 8 equipos que estarán clasificados. Luego irán escogiendo los ganadores como en el Oeste hasta que solo quede el campeón de la conferencia. Mostramos el proceso completo.
+
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%202%20-%204%20-%201%20(2).png?raw=true)
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%202%20-%204%20-%202%20(2).png?raw=true)
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%202%20-%204%20-%203%20(2).png?raw=true)
+
+MENU OPCION 3:
+
+
+MENU OPCION 4:
+Al pulsar en el menú principal la opción de salir del programa, el programa se acabará, mostrando un mensaje para que no parezca que el programa se ha estropeado y dar a entender al usuario que ha pulsado la opción de acabado.
+
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%204%20(2).png?raw=true)
