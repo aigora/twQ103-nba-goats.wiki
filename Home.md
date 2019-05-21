@@ -1,6 +1,6 @@
 Welcome to the twQ103-nba-goats wiki!
 
-![](https://github.com/aigora/twQ103-nba-goats/blob/master/logo.png.png?raw=true)
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/logo.png?raw=true)
 
 En primer lugar adjuntamos el diagrama de flujo, un breve esquema que ayuda a comprender el funcionamiento del trabajo:
 
