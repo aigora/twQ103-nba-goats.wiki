@@ -63,7 +63,21 @@ Al escoger el Este, pasa exactamente lo mismo, primero muestra los 15 equipos de
 ![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%202%20-%204%20-%203%20(2).png?raw=true)
 
 MENU OPCION 3:
+En esta opción nos encontraremos con la posibilidad de escoger nuestros propios premios all star, en donde podremos elegir cual ha sido el mejor jugador(MVP), el jugador que más ha mejorado, el mejor defensa, el mejor entrenador y el mejor novato. Todos estos datos se guardarán en un documento de texto denominado "allstar" que se encuentra en la carpeta del programa.
 
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%203%20Jugadores%20Elegidos.png?raw=true)
+
+Al haber acabado de rellenar tus premios all star, el programa te preguntará si quieres ver tus elecciones o si quieres salir del programa.
+
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%203%20Ver%20o%20no.png?raw=true)
+
+Si escoges la opción de salir, el programa acabaría en ese momento.
+
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%203%20no%20ver.png?raw=true)
+
+Si en cambio eliges la opción de ver tus elecciones, te mostrará en pantalla la ubicación donde se han guardado los premios all star que has escogido.
+
+![](https://github.com/aigora/twQ103-nba-goats/blob/master/Parte%203%20ver.png?raw=true)
 
 MENU OPCION 4:
 Al pulsar en el menú principal la opción de salir del programa, el programa se acabará, mostrando un mensaje para que no parezca que el programa se ha estropeado y dar a entender al usuario que ha pulsado la opción de acabado.
