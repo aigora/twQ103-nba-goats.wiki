@@ -1,1 +1,0 @@
-![Diagrama Flujo](https://github.com/aigora/twQ103-nba-goats/blob/master/DIAGRAMA%20FLUJO_NBA%20GOATS.png?raw=true)
